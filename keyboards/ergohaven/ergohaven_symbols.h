@@ -23,3 +23,4 @@
 #define EH_SYMBOL_GLOBE "\xEF\x82\xAC"
 #define EH_SYMBOL_LAYER "\xEF\x97\xBD"
 #define EH_SYMBOL_MAC "\xEF\x85\xB9"
+#define EH_SYMBOL_VIRUS "\xEE\x81\xB4"

@@ -363,7 +363,9 @@ const char *special_keycode_to_str(uint16_t keycode) {
             return EH_SYMBOL_LAYER EH_SYMBOL_ANGLES_RIGHT;
         case LAYER_PREV:
             return EH_SYMBOL_LAYER EH_SYMBOL_ANGLES_LEFT;
-        case QK_MACRO ... QK_MACRO_MAX:
+        case QK_MACRO:
+            return EH_SYMBOL_VIRUS;
+        case (QK_MACRO + 1) ... QK_MACRO_MAX:
             sprintf(buf, "M%d", keycode - QK_MACRO);
             return buf;
         case QK_TAP_DANCE ... QK_TAP_DANCE_MAX:

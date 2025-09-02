@@ -1,0 +1,6 @@
+Place ttf or woff files here
+
+npx lv_font_conv --bpp 2 --size 20 --no-compress --font Montserrat-SemiBold.ttf --range 1040-1103,1105 --font fa-solid-900.ttf --range 57460,63145,62761,61453,63692,61829,61932,61664,61442,61830,61444,62217-62220,61696-61699,61530,62201,62186,61705,61612,62973 --font fa-brands-400.ttf --range 61817,61818,61820 --format lvgl -o _tergohaven_symbols_20.c
+
+npx lv_font_conv --bpp 2 --size 28 --no-compress --font Montserrat-SemiBold.ttf --range 1040-1103,1105 --font fa-solid-900.ttf --range 57460,63145,62761,61453,63692,61829,61932,61664,61442,61830,61444,62217-62220,61696-61699,61530,62201,62186,61705,61612,62973 --font fa-brands-400.ttf --range 61817,61818,61820 --format lvgl -o ergohaven_symbols_28.c
+
